@@ -88,10 +88,10 @@ $('open').onclick=openLetter;$('env').onclick=openLetter;
 $('env').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}};
 const paragraphs=[
 'Chúc mừng sinh nhật Ngân nhé. ❤️',
-'Lời chúc hôm bữa nghe t voice cho m, t thấy buồn… vì t có cảm giác nguồn năng lượng của Ngân mà t từng biết dường như đã mất đi đâu đó.',
+'Lời chúc hôm bữa t nghe m voice cho t, t thấy buồn… vì t có cảm giác nguồn năng lượng của Ngân mà t từng biết dường như đã mất đi đâu đó.',
 'Cuộc đời này đã khắc nghiệt với bạn t quá. Có những chuyện chắc chẳng dễ dàng gì để vượt qua, nhưng t vẫn tin Ngân sẽ làm được thôi.',
 'Nhưng mà Ngân à, m không cần phải trở nên hoàn hảo, cũng không cần lúc nào cũng phải tỏ ra mạnh mẽ. T chỉ mong m có thể vui vẻ trở lại, dù chỉ một chút, như Ngân của những ngày trước đây.',
-'Mong tuổi mới sẽ dịu dàng với m hơn. Mong m có thêm nhiều ngày bình yên, nhiều lý do để cười thật lòng và luôn có những người thương m ở bên.'
+'Mong tuổi mới sẽ dịu dàng với m hơn, có thêm nhiều ngày bình yên, nhiều lý do để cười thật lòng và luôn có những người thương m ở bên.'
 ];
 let timer;
 function typeLetter(){clearInterval(timer);$('letter').innerHTML='';$('signature').textContent='';let pi=0,ci=0;let p=document.createElement('p');$('letter').appendChild(p);let full=paragraphs.join('\n');let chars=full.split('');timer=setInterval(()=>{if(ci>=chars.length){clearInterval(timer);$('signature').textContent='Thương m. Chúc mừng sinh nhật! ♡';return}let ch=chars[ci++];if(ch==='\n'){p=document.createElement('p');$('letter').appendChild(p)}else p.textContent+=ch},24)}
